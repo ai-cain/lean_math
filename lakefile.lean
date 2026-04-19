@@ -7,7 +7,7 @@ package "lean_math" where
 require mathlib from git
   "https://github.com/leanprover-community/mathlib4" @ "v4.16.0"
 
-lean_lib «LeanMath» where
+lean_lib «IMCA» where
   -- add library configuration options here
 
 @[default_target]
