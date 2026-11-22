@@ -1,3 +1,2 @@
-import IMCA.AnalysisI.Continuity
-import IMCA.AnalysisI.Elon.Section6
-import IMCA.AnalysisI.Exercises.AccumulationPoints
+-- Módulo raíz de IMCA
+-- Abre los archivos dentro de IMCA/ directamente en VS Code
